@@ -48,6 +48,7 @@ export function createMockPi(): MockPi {
     sendMessage: noop as any,
     sendUserMessage: noop as any,
     appendEntry: noop as any,
+    appendUsage: noop as any,
     setSessionName: noop as any,
     getSessionName: noop as any,
     setLabel: noop as any,
